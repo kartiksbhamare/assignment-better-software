@@ -1,0 +1,39 @@
+{
+  "next_id": 4,
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Plan my interview prep week",
+      "description": "Outline topics (DSA, system design, projects) and pick 3–4 focus areas.",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": null,
+      "tags": ["planning", "interview"],
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Review FocusFlow AI codebase",
+      "description": "Walk through backend (Flask, Mongo/JSON) and frontend (React) so I can explain it smoothly in interviews.",
+      "status": "in_progress",
+      "priority": "medium",
+      "dueDate": null,
+      "tags": ["project", "prep"],
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Record a dry‑run walkthrough",
+      "description": "Practice the 10–15 minute demo: product, architecture, AI usage, risks, and extensions.",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": null,
+      "tags": ["presentation"],
+      "createdAt": "2026-02-18T00:00:00Z",
+      "updatedAt": "2026-02-18T00:00:00Z"
+    }
+  ]
+}
+
